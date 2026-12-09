@@ -7,25 +7,6 @@ Arduino Uno lewat USB, lalu Uno mengubahnya menjadi **bunyi** dan mengirimnya ke
 Laptop A --USB--> Uno A --bunyi (jumper / HT)--> Uno B --USB--> Laptop B
 ```
 
-> **Baru di v0.6 (tampilan baru, mode gelap):** tata letak ala aplikasi chat desktop, dengan **sidebar**
-> (logo, kartu posko, panel koneksi) di kiri dan percakapan di kanan. Warnanya hitam + toska dari logo.
-> Di bawah header ada **pita sinyal** yang menggambar gelombang OOK dari bit asli data yang sedang
-> dipancarkan (kuning saat kirim ulang). Pesan yang diterima posko seberang ditandai **✓✓**, pesan gagal
-> punya tombol **Pancarkan ulang**, dan tombol kirim berupa ikon bulat di kanan kolom ketik. Font Archivo
-> dan Chakra Petch ikut dibawa di `assets/fonts` (lisensi OFL).
->
-> **Baru di v0.5 (tampilan "Indigo malam"):** header dengan indikator **Mengudara / Mendengar**,
-> pengaturan port di tombol **Pengaturan**, gelembung pesan dengan **jejak bit** (bit asli pesan, menyala
-> saat dipancarkan), bilah transmisi (bagian, percobaan, sisa waktu), latar bertekstur gelombang, dan pesan
-> gagal yang bisa diketuk untuk dipancarkan ulang. Lampiran lewat tombol **+**, kirim lewat **Pancarkan**.
->
-> **Baru di v0.4:** firmware `arduino/linkora_tahap1/` membuat Uno menjadi modem dengan **checksum,
-> ACK, dan kirim ulang** (maks 3 kali). Aplikasi menunggu laporan **STATUS** dari Uno sebelum
-> mengirim frame berikutnya, jadi tulisan "Terkirim" sekarang berarti **ACK dari Uno seberang sudah
-> diterima**. Pengiriman lewat bunyi lambat: sekitar **9 detik per 48 byte** (mode OOK).
->
-> Sketch lama `arduino/linkora_echo/` masih ada untuk uji USB saja (Uno memantulkan data).
-
 ## Daftar isi
 
 1. [Panduan cepat](#1-panduan-cepat)
