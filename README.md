@@ -2,10 +2,6 @@
 
 **Linkora FILE** adalah mode pada proyek **Linkora Chat** untuk mengirim pesan chat dan file melalui Arduino Uno menggunakan media bunyi/radio. Mode ini disebut "FILE" karena selain teks pendek, data dapat dipecah menjadi blok-blok dan dipancarkan sebagai pola Morse.
 
-Dokumen ini hanya membahas mode **Linkora FILE**. Untuk mode OOK dan Morse, lihat `README.md`.
-
-> **Status:** Driver utama mode ini, yaitu `filelink.py`, belum tersedia di repositori. Firmware `arduino/linkora_file.ino` tersedia, dan folder `if code/` berisi implementasi referensi encoder/decoder. Aplikasi belum dapat menjalankan mode FILE sampai `filelink.py` dan `errors.py` dilengkapi.
-
 ---
 
 ## Daftar isi
